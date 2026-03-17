@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Switch</title>
+</head>
+<body>
+    <header>
+        <h1>Bem vindo ao banco xyz</h1>
+        <p>O banco super seguro</p>
+    </header>
+    <section id="menuop">
+       <nav>
+            <ul>
+                <strong>1-</strong> Saldo
+            </ul>
+            <ul>
+                <strong>2-</strong> Extrato
+            </ul>
+            <ul>
+                <strong>3-</strong> Depósito
+            </ul>
+            <ul>
+                <strong>4-</strong> Sair
+            </ul>
+       </nav>
+    </section>
+
+    <section id="opusuário">
+        <label for="operacao">Digite a opção</label>
+        <input type="number" id="opcaoUsuario" placeholder="Escolha a opção">
+    <button onclick="executarBanco()">Confirmar</button>
+    </section>
+
+    <div id="painel" style="margin-top: 20px; font-family: monospace;">
+        </div>
+        <script src="indexaula.js"></script>
+        <footer>
+            <p> &copy;2026 Banco XYZ. Todos os direitos reservados.</p>
+        </footer>
+</body>
+</html>
